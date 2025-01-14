@@ -10,4 +10,27 @@
 
 ***
 
-### Minutes
+## Minutes
+
+### Roles established
+* Team Lead: Amanda
+* Artist: Margo
+* Programmer: Andrew
+* UI/UX Programmer/Designer: Amanda
+* Level Designer/World Builder: Brandi
+(Dakota will get a spot ASAP! :) )
+
+### Scenario Selection
+3rd person (not top down!)
+
+### Brainstorming 
+We'll do this in the server over the week
+
+### Schedule/timeline
+Amanda will create matrix re: git hub projects -- this includes alpha/beta stage goals
+Margo will email Sara about timeliness 
+
+### Communication Method
+Preferences: Discord is the way to go!
+Tentative: Wednesday meetings at 5:30 EST 
+Task assignment: info added to matrix
