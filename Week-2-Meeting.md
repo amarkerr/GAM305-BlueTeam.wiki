@@ -18,7 +18,7 @@
 * Programmer: Andrew
 * UI/UX Programmer/Designer: Amanda
 * Level Designer/World Builder: Brandi
-(Dakota will get a spot ASAP! :) )
+<br>(Dakota will get a spot ASAP! :) )
 
 ### Scenario Selection
 3rd person (not top down!)
