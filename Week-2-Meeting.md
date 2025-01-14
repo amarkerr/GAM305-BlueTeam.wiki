@@ -28,9 +28,9 @@ We'll do this in the server over the week
 
 ### Schedule/timeline
 Amanda will create matrix re: git hub projects -- this includes alpha/beta stage goals
-Margo will email Sara about timeliness 
+<br>Margo will email Sara about timeliness 
 
 ### Communication Method
 Preferences: Discord is the way to go!
-Tentative: Wednesday meetings at 5:30 EST 
-Task assignment: info added to matrix
+<br>Tentative: Wednesday meetings at 5:30 EST 
+<br>Task assignment: info added to matrix
