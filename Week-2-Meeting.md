@@ -17,8 +17,8 @@
 * Artist: Margo
 * Programmer: Andrew
 * UI/UX Programmer/Designer: Amanda
-* Level Designer/World Builder: Brandi
-<br/>(Dakota will get a spot ASAP! :) )
+* Level Designer/World Builder: Brandi, Dakota
+<br/>
 
 ### Scenario Selection
 3rd person (not top down!)
