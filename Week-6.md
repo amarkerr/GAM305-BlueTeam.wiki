@@ -17,7 +17,7 @@
 * There weren't any tools or techniques this week that we didn't find helpful.
 
 ---
-Respawns
-Objective GUI
-Quit buttons
-Assets
+* Respawns
+* Objective GUI
+* Quit buttons
+* Assets
